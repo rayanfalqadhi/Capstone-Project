@@ -239,18 +239,18 @@ table.cmp{border-collapse:collapse;width:100%}
   <h2>Credit risk is one question: will this person repay?</h2>
   <div class="fill dataG" style="grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px">
     <div class="step"><h3>The lender</h3><p class="num">Home Credit</p><p>lends to people who often have little or no credit history</p></div>
-    <div class="step"><h3>The difficulty</h3><p class="num">Little to go on</p><p>without a credit history, a risky applicant can look like a safe one</p></div>
+    <div class="step"><h3>The challenge</h3><p class="num">Limited credit history</p><p>Without sufficient credit history, lenders struggle to distinguish creditworthy applicants from those likely to experience repayment difficulties.</p></div>
     <div class="step hotstep"><h3>My project</h3><p class="num">Learn from the past</p><p>machine learning reads the application and past loans, and flags who may struggle</p></div>
   </div>
 </section>
 
 <section class="s split" data-sec="Problem" data-note="Every loan decision can go wrong in two ways. Approve a risky applicant and the bank can lose a large part of the loan. Turn away a good one and the bank loses a customer. The first mistake is the one my model works on: finding risky applicants before approval. The model does not reject anybody. It tells the analyst who needs a closer look.">
-  <div class="half dark" style="left:0"><h3 class="o">Approve the wrong person</h3><p class="num" style="font-size:62px;margin-top:12px">Lose the<br>loan</p></div>
-  <div class="half fire" style="right:0"><h3>Refuse the wrong person</h3><p class="num" style="font-size:62px;margin-top:12px">Lose the<br>customer</p></div>
-  <div class="mid2" style="position:absolute;left:64px;right:64px;top:42px"><h2 style="color:#fff;width:520px">Every loan decision has two ways to fail</h2></div>
+  <div class="half dark" style="left:0"><h3 class="o">Approve a risky applicant</h3><p class="num" style="font-size:62px;margin-top:12px">Credit<br>losses</p></div>
+  <div class="half fire" style="right:0"><h3>Reject a creditworthy applicant</h3><p class="num" style="font-size:62px;margin-top:12px">Missed<br>opportunities</p></div>
+  <div class="mid2" style="position:absolute;left:64px;right:64px;top:42px"><h2 style="color:#fff;width:520px">The lending trade-off</h2></div>
   <div class="mid2" style="position:absolute;left:0;right:0;bottom:0;background:#fff;color:var(--navy);padding:24px 64px;display:grid;grid-template-columns:1fr 1fr;gap:128px;font-size:20px">
-    <p><b style="font-size:23px">Problem statement</b><br>Financial institutions face the challenge of identifying loan applicants likely to experience repayment difficulties while minimizing potential credit losses and missed lending opportunities.</p>
-    <p><b style="font-size:23px">Aim</b><br>This project aims to develop a machine learning model for credit risk analysts and loan officers that predicts repayment risk, exceeds the baseline recall of <b>66.6%</b>, and maintains a minimum validation precision of <b>15.5%</b> to support informed lending decisions.</p></div>
+    <p><b style="font-size:23px">Problem statement</b><br>Financial institutions must identify applicants likely to face <b>repayment difficulties</b> without unnecessarily flagging <b>creditworthy borrowers</b>.</p>
+    <p><b style="font-size:23px">Aim &amp; success criteria</b><br>Machine learning for credit risk analysts and loan officers.<br><b>Recall &gt; 66.6% &nbsp;·&nbsp; Validation precision ≥ 15.5%</b></p></div>
 </section>
 
 <section class="s dark" data-sec="Problem" data-note="My main metric is recall: of all the people who really had difficulty, how many did the model catch? Why 70%? My simple baseline catches 66.6% on validation data and 67.9% on the test. A stronger model is only worth using if it clearly beats that, so I take 70% as the minimum, the first round number above both. It is my own target for this project, not a banking standard. Why 15.5% precision? It is the baseline's precision, so a model cannot win by just flagging more people.">
