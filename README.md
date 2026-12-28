@@ -138,5 +138,3 @@ Python · Jupyter Notebook · pandas · NumPy · Matplotlib · Seaborn · scikit
 ## References
 
 - Home Credit Group: [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk).
-- Alijs and Evgeny: [Third-place solution write-up](https://www.kaggle.com/competitions/home-credit-default-risk/writeups/alijs-evgeny-3rd-place-solution), inspiration for historical loan risk scoring.
-- [Credit-scoring repository](https://github.com/salkooheji/credit-scoring), inspiration for financial ratios and external score combinations.
